@@ -1,5 +1,5 @@
 {
- "date": "2026-11-13",
+ "date": "2026-11-16",
  "notes": [
   "Nifty 100: download failed (https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv: ReadTimeout from www.niftyindices.com/IndexConstituent/ind_nifty100list.csv; https://nsearchives.nseindia.com/content/indices/ind_nifty100list.csv: ReadTimeout from nsearchives.nseindia.com/content/indices/ind_nifty100list.csv), used saved list of 100",
   "S&P 500: 503 constituents downloaded"
@@ -12,7 +12,7 @@
  },
  "error_samples": {
   "india": [
-   "india:M&M: statements: HTTP 404 from api.roic.ai/v2/fundamental/income-statement/M%26M.BO",
+   "india:M&M: statements: ROIC.AI returned ISIN US55616P1049 for M&M.BO, expected INE101A01026",
    "india:M&M: price: HTTP 404 from api.roic.ai/v2/stock-prices/latest/INE101A01026",
    "india:LTM: price: HTTP 404 from api.roic.ai/v2/stock-prices/latest/INE214T01019",
    "india:ZYDUSLIFE: price: HTTP 404 from api.roic.ai/v2/stock-prices/latest/INE010B01027"
@@ -33,8 +33,8 @@
   "input_tokens": 0,
   "output_tokens": 0,
   "calls": 0,
-  "skipped_time_budget": 129,
-  "due_not_run": 369
+  "skipped_time_budget": 151,
+  "due_not_run": 391
  },
  "section_labels": {
   "valuation": "Valuation",
