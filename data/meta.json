@@ -1,5 +1,5 @@
 {
- "date": "2026-11-16",
+ "date": "2026-11-23",
  "notes": [
   "Nifty 100: download failed (https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv: ReadTimeout from www.niftyindices.com/IndexConstituent/ind_nifty100list.csv; https://nsearchives.nseindia.com/content/indices/ind_nifty100list.csv: ReadTimeout from nsearchives.nseindia.com/content/indices/ind_nifty100list.csv), used saved list of 100",
   "S&P 500: 503 constituents downloaded"
